@@ -230,7 +230,9 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 <script>
 const $=id=>document.getElementById(id),RM=matchMedia("(prefers-reduced-motion:reduce)").matches,FINE=matchMedia("(hover:hover) and (pointer:fine)").matches;
 const menu=$("menu"),veil=$("veil"),shut=()=>{menu.classList.remove("on");veil.classList.remove("on")};
-$("mBtn").onclick=()=>{menu.classList.add("on");veil.classList.add("on")};$("mX").onclick=shut;veil.onclick=shut;menu.addEventListener("click",e=>{const a=e.target.closest("a");if(a&&!a.dataset.k)shut()});
+const openMenu=()=>{clearTimeout(menu._t);menu.classList.add("on");veil.classList.add("on")};$("mBtn").onclick=openMenu;
+if(FINE){$("mBtn").addEventListener("pointerenter",()=>{clearTimeout(menu._h);menu._h=setTimeout(openMenu,120)});$("mBtn").addEventListener("pointerleave",()=>clearTimeout(menu._h));
+  menu.addEventListener("pointerenter",()=>clearTimeout(menu._t));menu.addEventListener("pointerleave",e=>{if(!menu.classList.contains("on"))return;clearTimeout(menu._t);menu._t=setTimeout(shut,450)})}$("mX").onclick=shut;veil.onclick=shut;menu.addEventListener("click",e=>{const a=e.target.closest("a");if(a&&!a.dataset.k)shut()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
 
 /* statement: words light up as it crosses the screen */
