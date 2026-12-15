@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نثار احمد احمدي</title>
+<meta name="description" content="سایټ ډېر ژر راځي.">
+<meta name="theme-color" content="#101522">
+<link rel="icon" href="img/na_mark_white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101522;--navy:#12244f;--teal:#0e6f78;--soft:#9aa3b8;--sun:#f2b632;--out:cubic-bezier(.16,.84,.24,1)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:Vazirmatn,system-ui,sans-serif;color:#fff;background:radial-gradient(120% 90% at 70% 20%,var(--teal) 0%,var(--navy) 46%,var(--ink) 100%) fixed var(--ink);display:grid;place-items:center;padding:32px 24px;text-align:center;-webkit-font-smoothing:antialiased;overflow:hidden}
+main{display:grid;justify-items:center;gap:clamp(26px,5vh,44px)}
+.lg{--w:clamp(120px,22vw,190px);--f1:#fff;--f2:#c6d0e6;--side:#6d7da2;display:block;position:relative;width:var(--w);aspect-ratio:360/256;perspective:700px}
+.lg span{position:absolute;inset:0;transform-style:preserve-3d}
+.lg .in{animation:lgin 1.8s var(--out) .2s both}
+.lg .sp{animation:lgsway 6.5s ease-in-out infinite alternate}
+.lg i{position:absolute;inset:0;-webkit-mask:url(img/na_mark_white.png) center/contain no-repeat;mask:url(img/na_mark_white.png) center/contain no-repeat;background:var(--side);transform:translateZ(calc(var(--z)*-2.6px))}
+.lg i.f{background:linear-gradient(165deg,var(--f1) 30%,var(--f2));transform:none}
+.lg i.f::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.95) 50%,transparent 62%) 130% 0/300% 100% no-repeat;animation:lgsweep 5s ease-in-out 2.4s infinite}
+.lg b{position:absolute;left:60.8%;top:62.1%;width:12.3%;height:32.5%;background:var(--f1);clip-path:polygon(0 0,100% 50%,0 100%);transform:translateZ(.5px);animation:lgtri 5s var(--out) 2.4s infinite}
+@keyframes lgin{from{opacity:0;transform:translateZ(-280px) rotateY(-85deg)}}
+@keyframes lgsway{from{transform:rotateY(-20deg) rotateX(5deg)}to{transform:rotateY(20deg) rotateX(-5deg)}}
+@keyframes lgsweep{0%,50%{background-position:130% 0}100%{background-position:-70% 0}}
+@keyframes lgtri{0%,72%,100%{transform:translateZ(.5px) scale(1)}84%{transform:translateZ(14px) scale(1.45)}}
+h1{font-weight:400;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--soft);animation:up 1.2s var(--out) 1s both}
+p.big{font-weight:300;font-size:clamp(2.1rem,7.2vw,4.4rem);line-height:1.5;animation:up 1.3s var(--out) 1.25s both}
+p.sm{max-width:26em;font-size:clamp(1rem,2.2vw,1.15rem);line-height:2;color:#d6dbe8;animation:up 1.3s var(--out) 1.5s both}
+.dot{display:inline-block;width:.22em;height:.22em;margin-inline-start:.12em;border-radius:50%;background:var(--sun);animation:blink 1.6s ease-in-out infinite alternate}
+@keyframes up{from{opacity:0;transform:translate3d(0,26px,0)}}
+@keyframes blink{to{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <span class="lg" aria-hidden="true"><span class="in"><span class="sp"><i style="--z:7"></i><i style="--z:6"></i><i style="--z:5"></i><i style="--z:4"></i><i style="--z:3"></i><i style="--z:2"></i><i style="--z:1"></i><i class="f"></i><b></b></span></span></span>
+  <h1>نثار احمد احمدي</h1>
+  <p class="big">سایټ ډېر ژر راځي<span class="dot"></span></p>
+  <p class="sm">دا ویب‌پاڼه د جوړېدو په حال کي ده. لږ صبر وکړئ، ډېر ژر به خلاصه سي.</p>
+</main>
+</body>
+</html>
