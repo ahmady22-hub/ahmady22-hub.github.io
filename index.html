@@ -1,47 +1,292 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ps" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>نثار احمد احمدي</title>
-<meta name="description" content="سایټ ډېر ژر راځي.">
-<meta name="theme-color" content="#101522">
+<meta name="description" content="د نثار احمد احمدي ویب‌پاڼه: مستندونه او لیکني.">
 <link rel="icon" href="img/na_mark_white.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap">
 <style>
-:root{--ink:#101522;--navy:#12244f;--teal:#0e6f78;--soft:#9aa3b8;--sun:#f2b632;--out:cubic-bezier(.16,.84,.24,1)}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%}
-body{font-family:Vazirmatn,system-ui,sans-serif;color:#fff;background:radial-gradient(120% 90% at 70% 20%,var(--teal) 0%,var(--navy) 46%,var(--ink) 100%) fixed var(--ink);display:grid;place-items:center;padding:32px 24px;text-align:center;-webkit-font-smoothing:antialiased;overflow:hidden}
-main{display:grid;justify-items:center;gap:clamp(26px,5vh,44px)}
-.lg{--w:clamp(120px,22vw,190px);--f1:#fff;--f2:#c6d0e6;--side:#6d7da2;display:block;position:relative;width:var(--w);aspect-ratio:360/256;perspective:700px}
-.lg span{position:absolute;inset:0;transform-style:preserve-3d}
-.lg .in{animation:lgin 1.8s var(--out) .2s both}
-.lg .sp{animation:lgsway 6.5s ease-in-out infinite alternate}
-.lg i{position:absolute;inset:0;-webkit-mask:url(img/na_mark_white.png) center/contain no-repeat;mask:url(img/na_mark_white.png) center/contain no-repeat;background:var(--side);transform:translateZ(calc(var(--z)*-2.6px))}
-.lg i.f{background:linear-gradient(165deg,var(--f1) 30%,var(--f2));transform:none}
-.lg i.f::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.95) 50%,transparent 62%) 130% 0/300% 100% no-repeat;animation:lgsweep 5s ease-in-out 2.4s infinite}
-.lg b{position:absolute;left:60.8%;top:62.1%;width:12.3%;height:32.5%;background:var(--f1);clip-path:polygon(0 0,100% 50%,0 100%);transform:translateZ(.5px);animation:lgtri 5s var(--out) 2.4s infinite}
-@keyframes lgin{from{opacity:0;transform:translateZ(-280px) rotateY(-85deg)}}
-@keyframes lgsway{from{transform:rotateY(-20deg) rotateX(5deg)}to{transform:rotateY(20deg) rotateX(-5deg)}}
-@keyframes lgsweep{0%,50%{background-position:130% 0}100%{background-position:-70% 0}}
-@keyframes lgtri{0%,72%,100%{transform:translateZ(.5px) scale(1)}84%{transform:translateZ(14px) scale(1.45)}}
-h1{font-weight:400;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--soft);animation:up 1.2s var(--out) 1s both}
-p.big{font-weight:300;font-size:clamp(2.1rem,7.2vw,4.4rem);line-height:1.5;animation:up 1.3s var(--out) 1.25s both}
-p.sm{max-width:26em;font-size:clamp(1rem,2.2vw,1.15rem);line-height:2;color:#d6dbe8;animation:up 1.3s var(--out) 1.5s both}
-.dot{display:inline-block;width:.22em;height:.22em;margin-inline-start:.12em;border-radius:50%;background:var(--sun);animation:blink 1.6s ease-in-out infinite alternate}
-@keyframes up{from{opacity:0;transform:translate3d(0,26px,0)}}
-@keyframes blink{to{opacity:.25}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+:root{ /* layout: one calm stage per section, in the manner of award-winning personal sites: full-height opening, oversized moving type, list with floating preview, rounded dark footer */
+  --paper:#f3f3f1; --ink:#101522; --navy:#12244f; --teal:#0e6f78; --mute:#666c7a; --line:#d5d6d4; --soft:#9aa3b8; --sun:#f2b632;
+  --spring:cubic-bezier(.3,1.3,.5,1); --out:cubic-bezier(.16,.84,.24,1); color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--ink);scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.6;font-variant-numeric:tabular-nums;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:500;line-height:1.3;text-wrap:balance}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:inherit}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.w{padding-inline:clamp(22px,7vw,110px)}
+.lbl{font-size:.8rem;color:var(--mute);font-weight:500}
+.round{display:inline-grid;place-items:center;border-radius:50%;background:var(--ink);color:#fff;font-weight:500;text-align:center;will-change:transform;transition:transform .7s var(--spring),background .4s}
+.round:hover{background:var(--teal)}
+.pill{display:inline-flex;align-items:center;justify-content:center;padding:16px 34px;border-radius:99px;box-shadow:inset 0 0 0 1px currentColor;font-weight:500;will-change:transform;transition:transform .7s var(--spring),background .4s,color .4s,box-shadow .4s}
+.pill:hover{background:var(--sun);color:var(--ink);box-shadow:none}
 </style>
 </head>
 <body>
-<main>
-  <span class="lg" aria-hidden="true"><span class="in"><span class="sp"><i style="--z:7"></i><i style="--z:6"></i><i style="--z:5"></i><i style="--z:4"></i><i style="--z:3"></i><i style="--z:2"></i><i style="--z:1"></i><i class="f"></i><b></b></span></span></span>
-  <h1>نثار احمد احمدي</h1>
-  <p class="big">سایټ ډېر ژر راځي<span class="dot"></span></p>
-  <p class="sm">دا ویب‌پاڼه د جوړېدو په حال کي ده. لږ صبر وکړئ، ډېر ژر به خلاصه سي.</p>
-</main>
+
+<style>
+.load{position:fixed;inset:0 0 -12vh 0;z-index:100;background:var(--ink);display:grid;place-items:center;border-radius:0 0 50% 50%/0 0 12vh 12vh;animation:lift 1.1s var(--out) 1.15s both}
+.load .lg{--w:112px;margin-bottom:12vh}.load .lg .in{animation-delay:.05s}
+/* living logo: extruded 3D mark that arrives from depth, turns slowly, catches a light sweep, and dips back when touched */
+.lg{--w:clamp(48px,4.600vw,64px);--f1:#fff;--f2:#c6d0e6;--side:#6d7da2;display:block;position:relative;width:var(--w);aspect-ratio:360/256;perspective:340px}
+.top.ink .lg{--f1:#1d3170;--f2:#0f1d45;--side:#050b20}
+.lg span{position:absolute;inset:0;transform-style:preserve-3d}
+.lg .in{animation:lgin 1.700s var(--out) 1.250s both}
+.lg .sp{animation:lgsway 6.500s ease-in-out infinite alternate}
+.lg.go .dp{animation:lgdip 1.500s var(--out)}
+.lg i{position:absolute;inset:0;-webkit-mask:url(img/na_mark_white.png) center/contain no-repeat;mask:url(img/na_mark_white.png) center/contain no-repeat;background:var(--side);transform:translateZ(calc(var(--z)*-1.150px))}
+.lg i.f{background:linear-gradient(165deg,var(--f1) 30%,var(--f2));transform:none}
+.lg i.f::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.95) 50%,transparent 62%) 130% 0/300% 100% no-repeat;animation:lgsweep 5s ease-in-out 3.200s infinite}
+.lg b{position:absolute;left:60.800%;top:62.100%;width:12.300%;height:32.500%;background:var(--f1);clip-path:polygon(0 0,100% 50%,0 100%);transform:translateZ(.500px);animation:lgtri 5s var(--out) 3.200s infinite}
+@keyframes lgin{from{opacity:0;transform:translateZ(-280px) rotateY(-85deg)}}
+@keyframes lgsway{from{transform:rotateY(-20deg) rotateX(5deg)}to{transform:rotateY(20deg) rotateX(-5deg)}}
+@keyframes lgdip{45%{transform:translateZ(-240px) rotateY(40deg);opacity:0}}
+@keyframes lgsweep{0%,50%{background-position:130% 0}100%{background-position:-70% 0}}
+@keyframes lgtri{0%,72%,100%{transform:translateZ(.500px) scale(1)}84%{transform:translateZ(9px) scale(1.450)}}
+@keyframes mark{from{opacity:0;transform:translate3d(0,26px,0) scale(.9)}}
+@keyframes lift{to{transform:translate3d(0,-112%,0)}}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:clamp(16px,2.400vw,30px) clamp(22px,7vw,110px);color:#fff;pointer-events:none;transition:color .5s}
+.top{transition:color .5s,transform .6s var(--out),background .4s}.top.hide{transform:translate3d(0,-110%,0)}.top.bar{background:rgba(243,243,241,.94);padding-block:12px}
+.top.ink{color:var(--ink)}.top a:first-child{position:relative;display:block}.top .k{position:absolute;inset:0;opacity:0}.top img{transition:opacity .5s}.top.ink .k{opacity:1}.top.ink .wh{opacity:0}.top.ink #mBtn{box-shadow:inset 0 0 0 1px var(--ink)}
+.top>*{pointer-events:auto}
+.top img{width:clamp(46px,4.600vw,62px)}
+.top nav{display:flex;gap:34px;font-weight:500}
+.top nav a{position:relative}.top nav a::after{content:"";position:absolute;inset:auto 50% -8px 50%;height:5px;width:5px;margin-inline:-2.500px;border-radius:50%;background:#fff;transform:scale(0);transition:transform .4s var(--spring)}
+.top nav a:hover::after{transform:scale(1)}
+#mBtn{display:none;padding:9px 22px;border-radius:99px;box-shadow:inset 0 0 0 1px #fff;font-weight:500}
+@media (max-width:820px){.top nav{display:none}#mBtn{display:block}}
+.menu{position:fixed;inset:0 auto 0 0;z-index:60;width:min(100%,520px);background:var(--ink);color:#fff;padding:clamp(90px,14vh,150px) clamp(28px,6vw,70px) 40px;display:flex;flex-direction:column;gap:6px;
+  transform:translate3d(-130%,0,0);transition:transform 1.05s cubic-bezier(.76,0,.24,1);will-change:transform}
+.menu::after{content:"";position:absolute;inset:0 -12% 0 auto;width:24%;background:var(--ink);border-radius:50%;z-index:-1;transition:transform 1.05s cubic-bezier(.76,0,.24,1);transform:scaleX(1)}
+.menu.on{transform:none}.menu.on::after{transform:scaleX(0)}
+.menu{overflow-y:auto;gap:0}
+.menu small{color:var(--soft);padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.2)}
+.menu small,.menu .nv{opacity:0;transition:opacity .35s}.menu.on small{opacity:1;transition:opacity .9s .5s}.menu.on .nv{opacity:1;transition:opacity 1s 1.35s}
+.cat{border-bottom:1px solid rgba(255,255,255,.12);opacity:0;transform:translate3d(-44px,0,0);transition:opacity .4s,transform .55s var(--out)}
+.menu.on .cat{opacity:1;transform:none;transition:opacity .85s calc(var(--i)*80ms + .55s),transform 1.15s var(--out) calc(var(--i)*80ms + .55s)}
+.cat>button{position:static;display:flex;justify-content:space-between;align-items:center;width:100%;padding:clamp(9px,1.500vh,14px) 0;border-radius:0;box-shadow:none;font-size:clamp(1.350rem,3.100vh,1.900rem);font-weight:400;transition:color .4s}
+.cat>button::after{content:"";width:11px;height:11px;margin:0 6px 6px;border-inline-start:1.500px solid currentColor;border-bottom:1.500px solid currentColor;transform:rotate(-45deg);opacity:.6;transition:transform .7s var(--spring),border-color .6s,opacity .6s}
+.cat.open>button::after{border-color:var(--sun);opacity:1}
+.cat>button span{display:inline-flex;align-items:center;transition:transform .7s var(--out),color .6s}
+.cat>button span::before{content:"";height:2px;width:0;background:var(--sun);border-radius:2px;margin-inline-end:0;transition:width .65s var(--out),margin .65s var(--out)}
+.cat.open>button span,.cat>button:focus-visible span{color:var(--sun)}
+.cat.open>button span::before{width:22px;margin-inline-end:12px}
+@media (hover:hover){.cat>button:hover span{color:var(--sun);transform:translate3d(-10px,0,0)}.cat>button:hover span::before{width:22px;margin-inline-end:12px}}
+.cat>button:active span{transform:translate3d(-16px,0,0) scale(.97)}
+.cat .sub a span{position:relative;display:inline-block;transition:transform .5s var(--spring),color .35s}
+.cat .sub a span::after{content:"";position:absolute;inset:auto 0 .45em 0;height:1.500px;background:var(--sun);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--out)}
+@media (hover:hover){.cat .sub a:hover span{color:var(--sun);transform:translate3d(0,-3px,0)}.cat .sub a:hover span::after{transform:scaleX(1)}}
+.cat .sub a:active span{color:var(--sun);transform:scale(.94)}
+.cat .sub a.hit span{color:var(--sun);animation:hit .42s var(--spring)}.cat .sub a.hit span::after{transform:scaleX(1)}
+@keyframes hit{40%{transform:scale(1.160)}}
+.cat.open>button{color:inherit}.cat.open>button::after{transform:translateY(6px) rotate(135deg)}
+.cat .sub{display:grid;grid-template-rows:0fr;transition:grid-template-rows .75s cubic-bezier(.6,0,.2,1) .14s}
+.cat.open .sub{grid-template-rows:1fr;transition:grid-template-rows .8s var(--out)}
+.cat .sub>div{overflow:hidden;display:flex;flex-wrap:wrap;gap:0 24px}
+.cat .sub>div::after{content:"";flex-basis:100%;height:12px}
+.cat .sub a{font-size:1.050rem;color:#cfd5e6;line-height:2.400;opacity:0;transform:translate3d(0,-10px,0);transition:opacity .38s calc((4 - var(--j))*45ms),transform .5s var(--out) calc((4 - var(--j))*45ms),color .3s}
+.cat .sub a:hover{color:#fff}
+.cat.open .sub a{opacity:1;transform:none;transition:opacity .5s calc(var(--j)*60ms + .12s),transform .7s var(--out) calc(var(--j)*60ms + .12s),color .3s}
+.nv{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:24px;color:var(--soft);font-size:.95rem;line-height:2.200}
+.nv a:hover{color:#fff}
+.menu>button{position:absolute;top:clamp(16px,2.400vw,30px);right:clamp(22px,6vw,70px);padding:9px 22px;border-radius:99px;box-shadow:inset 0 0 0 1px #fff}
+.menu footer{margin-top:auto;color:var(--soft);font-size:.9rem;direction:ltr;text-align:right}
+.veil{position:fixed;inset:0;z-index:55;background:rgba(16,21,34,.45);opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
+.veil.on{opacity:1;visibility:visible;transition-delay:0s}
+</style>
+<div class="load" aria-hidden="true"><span class="lg"><span class="in"><span class="dp"><span class="sp"><i style="--z:7"></i><i style="--z:6"></i><i style="--z:5"></i><i style="--z:4"></i><i style="--z:3"></i><i style="--z:2"></i><i style="--z:1"></i><i class="f"></i><b></b></span></span></span></span></div>
+<header class="top" id="hd">
+  <a class="lg" id="lg" href="#top" aria-label="کور"><span class="in"><span class="dp"><span class="sp"><i style="--z:7"></i><i style="--z:6"></i><i style="--z:5"></i><i style="--z:4"></i><i style="--z:3"></i><i style="--z:2"></i><i style="--z:1"></i><i class="f"></i><b></b></span></span></span></a>
+  <nav><a href="#work">مستندونه</a><a href="#writing">لیکني</a><a href="#contact">اړیکه</a></nav>
+  <button type="button" id="mBtn">مینو</button>
+</header>
+<div class="veil" id="veil"></div>
+<aside class="menu" id="menu" aria-label="مینو"><button type="button" id="mX">بندول</button><small>موضوعات</small><div id="cats"></div><nav class="nv"><a href="#top">کور</a><a href="#work">مستندونه</a><a href="#writing">ټولي لیکني</a><a href="#contact">اړیکه</a></nav>
+  <footer>youtube.com/@NisarAhmadAhmadi</footer></aside>
+
+<style>
+.hero{position:relative;height:100vh;min-height:620px;max-height:1000px;overflow:hidden;color:#fff;background:radial-gradient(120% 90% at 20% 0%,#17717b 0%,var(--navy) 55%,#0c1736 100%)}
+.shot{position:absolute;inset:auto auto 0 50%;height:86%;aspect-ratio:49/72;transform:translateX(-50%);will-change:transform}
+.shot img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(#000 62%,transparent 98%),radial-gradient(closest-side,#000 70%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 62%,transparent 98%),radial-gradient(closest-side,#000 70%,transparent);mask-composite:intersect;animation:shot 1.8s var(--out) 1.2s both}
+@keyframes shot{from{opacity:0;transform:translate3d(0,6%,0) scale(1.06)}}
+.loc{position:absolute;top:38%;right:0;display:flex;align-items:center;gap:14px;background:var(--ink);padding:12px 26px 12px 12px;border-radius:99px 0 0 99px;font-size:.9rem;line-height:1.4;animation:slide 1.2s var(--out) 1.5s both}
+.loc i{width:46px;height:46px;border-radius:50%;background:#2c3447;display:grid;place-items:center}
+.loc svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.300;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes slide{from{transform:translate3d(110%,0,0)}}
+.role{position:absolute;top:34%;left:clamp(22px,9vw,150px);font-size:clamp(1.150rem,2.200vw,1.900rem);font-weight:400;line-height:1.5;animation:up 1.2s var(--out) 1.6s both}
+.role svg{width:22px;height:22px;display:block;margin-bottom:clamp(14px,3vh,34px);fill:none;stroke:#fff;stroke-width:1.500}
+@keyframes up{from{opacity:0;transform:translate3d(0,40px,0)}}
+.mq{position:absolute;inset:auto 0 clamp(26px,7vh,70px) auto;display:flex;width:max-content;white-space:nowrap;font-size:clamp(4.600rem,15vw,13.500rem);font-weight:400;line-height:1.15;letter-spacing:-.01em;will-change:transform;animation:mq 34s linear infinite}
+.mq span{padding-inline:.18em}
+@keyframes mq{to{transform:translate3d(50%,0,0)}}
+@media (max-width:820px){.shot{height:74%}.loc,.role{display:none}}
+</style>
+<section class="hero" id="top">
+  <div class="shot" id="shot"><img src="img/mirwais_p.jpg" alt="د «میرویس نیکه» مستند یوه صحنه"></div>
+  <div class="mq" aria-hidden="true"><span>مستندونه — لیکني — تاریخ — ادب — نړۍ —</span><span>مستندونه — لیکني — تاریخ — ادب — نړۍ —</span></div>
+</section>
+
+<style>
+.say{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:clamp(30px,6vw,110px);padding-block:clamp(80px,15vh,170px) clamp(90px,16vh,190px);align-items:start;position:relative}
+.say h2{font-size:clamp(1.700rem,3.300vw,2.900rem);font-weight:400;line-height:1.75}
+.say h2 span{opacity:.16;transition:opacity .5s}
+.say h2 span.on{opacity:1}
+.say p{color:var(--ink);font-size:1.05rem;line-height:1.9;padding-top:.8em}
+.say .round{width:clamp(130px,13vw,180px);height:clamp(130px,13vw,180px);margin-top:clamp(30px,6vh,70px);font-size:1.05rem}
+@media (max-width:820px){.say{grid-template-columns:1fr}}
+</style>
+<section class="say w">
+  <h2 id="say">دلته تاریخ، ادب، سیاست، نړۍ او ټکنالوژي په ساده، دقیقه او د لوستلو وړ ژبه بیانېږي.</h2>
+  <div><p>مستندونه د کتلو لپاره، لیکني د لوستلو لپاره. موضوعات له مینو څخه وټاکئ.</p><a class="round mag" href="#writing">لیکني</a></div>
+</section>
+
+<style>
+.work{padding-bottom:clamp(70px,12vh,140px)}
+.rows{border-top:1px solid var(--line);margin-top:26px}
+.rowi{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:clamp(30px,5.500vh,64px) clamp(0px,3vw,50px);border-bottom:1px solid var(--line);transition:padding .6s var(--out),opacity .4s}
+.rowi h3{font-size:clamp(2.200rem,5.600vw,4.800rem);font-weight:400;line-height:1.3;transition:transform .6s var(--out)}
+.rowi p{color:var(--ink);font-weight:400;white-space:nowrap;transition:transform .6s var(--out)}
+@media (hover:hover){.rows:hover .rowi{opacity:.4}.rows .rowi:hover{opacity:1}.rowi:hover h3{transform:translate3d(-18px,0,0)}.rowi:hover p{transform:translate3d(18px,0,0)}}
+.rowi .th{display:none}
+@media (hover:none),(max-width:820px){.rowi{flex-direction:column;align-items:stretch;padding-inline:0;gap:12px}.rowi .th{display:block;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:var(--c);order:-1}.rowi .th img{width:100%;height:100%;object-fit:cover}.rowi .th b{display:grid;place-items:center;height:100%;color:#fff;font-size:3.400rem;font-weight:300;direction:ltr}}
+.peek{position:fixed;top:0;left:0;z-index:30;width:400px;height:260px;margin:-130px 0 0 -200px;pointer-events:none;overflow:hidden;transform:translate3d(var(--x,0),var(--y,0),0) scale(var(--s,0));transition:transform .5s var(--out)}
+.peek div{height:100%;transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.peek figure{margin:0;height:100%;display:grid;place-items:center;background:var(--c);color:#fff;font-size:5rem;font-weight:300;direction:ltr}
+.peek img{width:100%;height:100%;object-fit:cover}
+.peek em{position:absolute;inset:50% auto auto 50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font-style:normal;font-weight:500;font-size:.9rem}
+.more{display:flex;justify-content:center;margin-top:clamp(36px,7vh,70px)}
+</style>
+<section class="work w" id="work">
+  <span class="lbl">وروستي مستندونه</span>
+  <div class="rows" id="rows">
+    <a class="rowi" href="https://youtu.be/vhtvjURj01c" data-i="0"><span class="th"><img src="img/mirwais.jpg" alt=""></span><h3>میرویس نیکه</h3><p>تاریخي لنډ مستند، 2026</p></a>
+    <div class="rowi" data-i="1"><span class="th" style="--c:#0e6f78"><b>1880</b></span><h3>د میوند غزا</h3><p>په جوړېدو کي</p></div>
+    <div class="rowi" data-i="2"><span class="th" style="--c:#12244f"><b>1747</b></span><h3>احمدشاه بابا</h3><p>په جوړېدو کي</p></div>
+  </div>
+  <div class="more"><a class="pill mag" href="https://youtube.com/@NisarAhmadAhmadi">ټول په یوټیوب کي</a></div>
+</section>
+<div class="peek" id="peek" aria-hidden="true"><div id="peekIn"><figure><img src="img/mirwais.jpg" alt=""></figure><figure style="--c:#0e6f78">1880</figure><figure style="--c:#12244f">1747</figure></div><em>وګورئ</em></div>
+
+<style>
+.write{background:#fff;padding-block:clamp(70px,12vh,140px);border-radius:clamp(26px,4vw,60px) clamp(26px,4vw,60px) 0 0}
+.tags{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:22px calc(-1*clamp(22px,7vw,110px)) 0;padding:4px clamp(22px,7vw,110px) 8px}.tags::-webkit-scrollbar{display:none}
+.tags button{flex:none;padding:11px 24px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);font-weight:500;transition:background .4s,color .4s,box-shadow .4s,transform .6s var(--spring)}
+.tags button:active{transform:scale(.94)}
+.tags button[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:none}
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.600vw,38px);margin-top:clamp(22px,4vh,44px)}
+.post{display:grid;gap:14px;align-content:start;animation:up .9s var(--out) both;animation-delay:calc(var(--i)*80ms)}
+.post .pn{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:linear-gradient(140deg,var(--c),color-mix(in srgb,var(--c) 55%,#060a16));color:#fff;padding:clamp(16px,2.200vw,30px);display:flex;flex-direction:column;justify-content:space-between}
+.post .pn b{font-weight:300;font-size:clamp(2.600rem,6vw,5.200rem);line-height:1;direction:ltr;text-align:left;opacity:.9;transition:transform .9s var(--out)}
+.post .pn span{font-size:clamp(1.500rem,3vw,2.600rem);font-weight:400;line-height:1.3;transition:transform .9s var(--out)}
+.post .pn::after{content:"";position:absolute;inset:auto -20% -60% auto;width:70%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.08);transition:transform 1.200s var(--out)}
+.post:hover .pn::after{transform:scale(1.500)}.post:hover .pn b{transform:translate3d(8px,0,0)}.post:hover .pn span{transform:translate3d(-8px,0,0)}
+.post h3{font-size:clamp(1.250rem,1.900vw,1.700rem);font-weight:500;line-height:1.5}
+.post p{color:var(--mute)}
+.post small{color:var(--mute);font-size:.8rem}
+.none{grid-column:1/-1;color:var(--mute);padding:40px 0;font-size:1.1rem}
+.post:first-child{grid-column:1/-1;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center;gap:clamp(18px,3vw,50px)}
+.post:first-child .pn{grid-row:1/4;aspect-ratio:16/9}
+.post:first-child h3{font-size:clamp(1.500rem,3vw,2.700rem);align-self:end}
+@media (max-width:820px){.posts{grid-template-columns:1fr}.post:first-child{grid-template-columns:1fr}.post:first-child .pn{grid-row:auto}}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);padding-block:clamp(80px,14vh,160px);background:#fff}
+.about h2{font-size:clamp(1.500rem,2.600vw,2.300rem);font-weight:400;line-height:1.8}
+.nums div{display:flex;align-items:center;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.nums div:first-child{border-top:1px solid var(--line)}
+.nums b{flex:none;width:clamp(110px,11vw,170px);font-size:clamp(2.800rem,5vw,4.400rem);font-weight:300;line-height:1.1}
+.nums span{color:var(--mute)}
+@media (max-width:820px){.about{grid-template-columns:1fr}}
+.curve{height:clamp(40px,10vh,120px);background:#fff;position:relative;z-index:2;border-radius:0 0 50% 50%/0 0 100% 100%;margin-bottom:calc(-1*clamp(40px,10vh,120px));will-change:height}
+.foot{background:var(--ink);color:#fff;padding-top:clamp(110px,22vh,230px)}
+.foot h2{font-size:clamp(3rem,9vw,7.500rem);font-weight:400;line-height:1.25;display:flex;align-items:center;gap:.25em;flex-wrap:wrap}
+.foot h2 img{width:.9em}
+.foot .bar{position:relative;border-top:1px solid rgba(255,255,255,.22);margin-top:clamp(50px,9vh,100px);padding-top:clamp(36px,6vh,60px);display:flex;flex-wrap:wrap;gap:14px}
+.foot .round{position:absolute;top:0;left:clamp(10px,8vw,130px);width:clamp(140px,14vw,190px);height:clamp(140px,14vw,190px);margin-top:calc(-.5*clamp(140px,14vw,190px));background:var(--teal);font-size:1.05rem}
+.foot .round:hover{background:var(--sun);color:var(--ink)}
+.foot .end{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;padding-block:clamp(50px,9vh,100px) 34px;font-size:.95rem}
+.foot .end small{display:block;color:var(--soft);font-size:.72rem;margin-bottom:6px}
+.foot .end span{direction:ltr;display:inline-block}
+@media (max-width:820px){.foot .bar{padding-top:110px}}
+</style>
+<section class="write w" id="writing">
+  <span class="lbl" id="wLbl">لیکني</span>
+  <div class="tags" id="tags"></div>
+  <div class="posts" id="posts"></div>
+</section>
+<div id="nums" hidden></div>
+<div class="curve" id="curve"></div>
+<footer class="foot w" id="contact">
+  <h2><img src="img/na_mark_white.png" alt="">راسره<br>پاتي سئ</h2>
+  <div class="bar"><a class="round mag" href="https://youtube.com/@NisarAhmadAhmadi">یوټیوب چینل</a>
+    <a class="pill mag" href="https://youtu.be/vhtvjURj01c">میرویس نیکه وګورئ</a><a class="pill mag" href="#top">بېرته سر ته</a></div>
+  <div class="end"><div><small>چینل</small><span>youtube.com/@NisarAhmadAhmadi</span></div><div><small>نسخه</small><span>2026 ©</span></div></div>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id),RM=matchMedia("(prefers-reduced-motion:reduce)").matches,FINE=matchMedia("(hover:hover) and (pointer:fine)").matches;
+const menu=$("menu"),veil=$("veil"),shut=()=>{menu.classList.remove("on");veil.classList.remove("on")};
+$("mBtn").onclick=()=>{menu.classList.add("on");veil.classList.add("on")};$("mX").onclick=shut;veil.onclick=shut;menu.addEventListener("click",e=>{const a=e.target.closest("a");if(a&&!a.dataset.k)shut()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")shut()});
+
+/* statement: words light up as it crosses the screen */
+const say=$("say");say.innerHTML=say.textContent.trim().split(/\s+/).map(w=>"<span>"+w+"</span>").join(" ");
+const words=[...say.children],shot=$("shot"),curve=$("curve");let q=false;
+function onScroll(){q=false;const vh=innerHeight,r=say.getBoundingClientRect(),p=Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.35))),n=Math.round(p*words.length);
+  words.forEach((w,i)=>w.classList.toggle("on",RM||i<n));
+  if(!RM){shot.style.transform="translateX(-50%) scale("+(1+Math.min(scrollY,900)*.00012)+")";
+    const c=curve.getBoundingClientRect(),k=Math.max(0,Math.min(1,(c.top-vh*.25)/(vh*.75)));curve.style.height=(k*Math.min(120,vh*.14))+"px"}}
+const hd=$("hd"),darks=[$("top"),$("contact")];let ly=0;
+function tone(){const ink=!darks.some(d=>{const r=d.getBoundingClientRect();return r.top<=40&&r.bottom>40}),y=scrollY,past=y>innerHeight*.9;
+  hd.classList.toggle("ink",ink);if(past&&y>ly+2)hd.classList.add("hide");else if(y<ly-2||!past)hd.classList.remove("hide");
+  hd.classList.toggle("bar",past&&ink);ly=y}
+addEventListener("scroll",tone,{passive:true});tone();
+addEventListener("scroll",()=>{if(!q){q=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+
+const lg=$("lg");["pointerenter","click"].forEach(ev=>lg.addEventListener(ev,()=>{if(!RM)lg.classList.add("go")}));lg.addEventListener("animationend",e=>{if(e.animationName==="lgdip")lg.classList.remove("go")});
+/* magnetic buttons */
+if(FINE&&!RM)document.querySelectorAll(".mag").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform="translate3d("+((e.clientX-r.left-r.width/2)*.32)+"px,"+((e.clientY-r.top-r.height/2)*.32)+"px,0)"});
+  b.addEventListener("pointerleave",()=>b.style.transform="")});
+
+/* work list: preview follows the pointer */
+const peek=$("peek"),rows=$("rows");
+if(FINE){rows.addEventListener("pointermove",e=>{peek.style.setProperty("--x",e.clientX+"px");peek.style.setProperty("--y",e.clientY+"px")});
+  rows.querySelectorAll(".rowi").forEach(r=>r.addEventListener("pointerenter",()=>{peek.style.setProperty("--s",1);$("peekIn").style.transform="translate3d(0,"+(-100*r.dataset.i)+"%,0)"}));
+  rows.addEventListener("pointerleave",()=>peek.style.setProperty("--s",0))}
+
+/* writing */
+const CATS=[
+["l","ادب","#9b3d5a",["شعر","کیسه","ناول","تحقیق","د کتاب کتنه"]],
+["h","تاریخ","#8a5a2b",["معاصر تاریخ","لرغونی تاریخ","شخصیتونه","جګړې"]],
+["p","سیاست","#7a2f2f",["افغانستان","سیمه","تحلیل","مرکې"]],
+["w","نړۍ","#2b6a8f",["آسیا","منځنی ختیځ","اروپا","امریکا"]],
+["e","اقتصاد","#6b7a1f",["سوداګري","بازار","کار او روزګار","پراختیا"]],
+["t","ټکنالوژي","#2f4f9e",["مصنوعي ځیرکتیا","وسایل","انټرنټ","لارښودونه"]],
+["f","فلم","#4b3f8f",["مستند","سینما","کتنه","د فلم جوړولو چل"]],
+["g","جغرافیه","#1f7a5a",["ولایتونه","سیندونه","نقشې"]],
+["r","حقونه","#0e6f78",["د ښځو حقونه","ښوونه","کډوال"]]];
+const T=CATS.map(c=>[c[0],c[1],c[2]]);
+const POSTS=[];
+let cur="all",sub="";
+function draw(){$("tags").innerHTML=[["all","ټولي"]].concat(T).map(t=>'<button type="button" data-k="'+t[0]+'" aria-pressed="'+(t[0]===cur)+'">'+t[1]+'</button>').join("");
+  const c=T.find(x=>x[0]===cur);$("wLbl").textContent=c?"لیکني: "+c[1]+(sub?"، "+sub:""):"لیکني";
+  const list=cur==="all"?POSTS.slice(0,5):POSTS.filter(p=>p[0]===cur);
+  $("posts").innerHTML=list.length?list.map((p,i)=>{const t=T.find(x=>x[0]===p[0]);return '<article class="post" style="--i:'+i+';--c:'+t[2]+'"><div class="pn"><b>'+String(i+1).padStart(2,"0")+'</b><span>'+t[1]+'</span></div><h3>'+p[1]+'</h3><p>'+p[2]+'</p></article>'}).join(""):'<p class="none">په دې برخه کي لیکني ډېر ژر راځي.</p>';
+  const a=$("tags").querySelector('[aria-pressed="true"]'),h=$("tags");if(a)h.scrollTo({left:a.offsetLeft-(h.clientWidth-a.offsetWidth)/2,behavior:"smooth"})}
+$("tags").onclick=e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;sub="";draw()}};draw();
+/* menu: general categories that open their own list */
+const cats=$("cats");
+cats.innerHTML=CATS.map((c,i)=>'<div class="cat" style="--i:'+i+'"><button type="button" aria-expanded="false"><span>'+c[1]+'</span></button><div class="sub"><div>'+c[3].map((n,j)=>'<a href="#writing" data-k="'+c[0]+'" data-s="'+n+'" style="--j:'+j+'"><span>'+n+'</span></a>').join("")+'</div></div></div>').join("");
+function openCat(el){[...cats.children].forEach(c=>{const on=c===el&&!(c.classList.contains("open")&&el._tap);c.classList.toggle("open",on);c.firstElementChild.setAttribute("aria-expanded",on)})}
+cats.addEventListener("click",e=>{const b=e.target.closest(".cat>button");if(b){const c=b.parentNode;if(c.classList.contains("open")&&performance.now()-(c._ht||0)<500)return;c._tap=true;openCat(c);c._tap=false;return}
+  const a=e.target.closest("a[data-k]");if(a){e.preventDefault();if(cats._busy)return;cats._busy=true;a.classList.add("hit");const c=a.closest(".cat");setTimeout(()=>{c.classList.remove("open");c.firstElementChild.setAttribute("aria-expanded",false);setTimeout(()=>{a.classList.remove("hit");cats._busy=false;cur=a.dataset.k;sub=a.dataset.s;draw();shut();$("writing").scrollIntoView({behavior:RM?"auto":"smooth"})},RM?0:620)},RM?0:400)}});
+if(FINE)[...cats.children].forEach(c=>c.addEventListener("pointerenter",()=>{if(!c.classList.contains("open")){c._ht=performance.now();openCat(c)}}));
+
+new IntersectionObserver((en,ob)=>{if(!en[0].isIntersecting)return;ob.disconnect();if(RM)return;
+  document.querySelectorAll("#nums b").forEach(b=>{const to=+b.dataset.n,from=to>100?to-40:0,st=performance.now();(function f(t){const u=Math.min(1,(t-st)/1400),e=1-Math.pow(1-u,3);b.textContent=Math.round(from+(to-from)*e);if(u<1)requestAnimationFrame(f)})(st)})},{threshold:.4}).observe($("nums"));
+
+</script>
 </body>
 </html>
